@@ -1,0 +1,79 @@
+{
+  "schema_version": "atlas-observatory-trace/v1",
+  "observatory": "cosmac-1802-galileo",
+  "scenario": "02_galileo_native_square",
+  "description": "Galileo / GLL-MAG native 1802 threaded-colon execution (: SQUARE DUP * ; 12 SQUARE -> 144) verifying step count, machine cycles, register snapshot, and full execution-stream digest.",
+  "evidence_tier": "software-simulated",
+  "clock_hz": 1600000,
+  "machine_cycles_per_second": 200000,
+  "provenance": {
+    "source_repository": "RandoSY/project-atlas",
+    "source_branch": "atlas-web-preview",
+    "source_path": "web/atlas/cosmac-elf/index.html",
+    "source_commit": "72120e5",
+    "observatory_path": "processors/1802"
+  },
+  "forth_word": "SQUARE",
+  "forth_definition": ": SQUARE DUP * ;",
+  "input_stack": [
+    12
+  ],
+  "output_stack": [
+    144
+  ],
+  "compiled_cfa": "1000",
+  "native_instructions": 550,
+  "machine_cycles": 1132,
+  "threaded_calls": 1,
+  "execution_stream_sha256": "a3f6dcaade90195655dbecf4d9c4e551cadc5aab83c02c6751695c1f01800d53",
+  "first_16_steps": [
+    "0201:4D:10:0",
+    "0202:B9:10:0",
+    "0203:4D:00:0",
+    "0204:A9:00:0",
+    "0205:49:02:0",
+    "0206:B3:02:0",
+    "0207:49:18:0",
+    "0208:A3:18:0",
+    "0209:30:18:0",
+    "0200:D3:18:0",
+    "0218:8D:02:0",
+    "0219:22:02:0",
+    "021A:52:02:0",
+    "021B:9D:08:0",
+    "021C:22:08:0",
+    "021D:52:08:0"
+  ],
+  "last_16_steps": [
+    "0225:42:08:0",
+    "0226:BD:08:0",
+    "0227:42:02:0",
+    "0228:AD:02:0",
+    "0229:DF:02:0",
+    "0201:4D:04:0",
+    "0202:B9:04:0",
+    "0203:4D:91:0",
+    "0204:A9:91:0",
+    "0205:49:04:0",
+    "0206:B3:04:0",
+    "0207:49:93:0",
+    "0208:A3:93:0",
+    "0209:30:93:0",
+    "0200:D3:93:0",
+    "0493:00:93:0"
+  ],
+  "final_snapshot": {
+    "P": 3,
+    "X": 7,
+    "D": "93",
+    "DF": 0,
+    "PC": "0494",
+    "R2_return_stack": "F000",
+    "R9_W": "0493",
+    "R13_I": "0804",
+    "R14_S": "DFFE",
+    "R15_NEXT": "0201",
+    "idle": true,
+    "halted": false
+  }
+}

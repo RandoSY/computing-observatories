@@ -1,0 +1,426 @@
+{
+  "schema_version": "atlas-observatory-trace/v1",
+  "observatory": "cosmac-1802-galileo",
+  "scenario": "01_elf_q_and_io",
+  "description": "Classic COSMAC ELF assembly sequence exercising R2 pointer setup, Q flip-flop (SEQ/REQ), Port 4 OUT/INP, arithmetic ADI, and IDL.",
+  "evidence_tier": "software-simulated",
+  "clock_hz": 1000000,
+  "machine_cycles_per_second": 125000,
+  "provenance": {
+    "source_repository": "RandoSY/project-atlas",
+    "source_branch": "atlas-web-preview",
+    "source_path": "web/atlas/cosmac-elf/index.html",
+    "source_commit": "72120e5",
+    "observatory_path": "processors/1802"
+  },
+  "assembled_bytes": [
+    {
+      "address": "0000",
+      "value": "F8"
+    },
+    {
+      "address": "0001",
+      "value": "10"
+    },
+    {
+      "address": "0002",
+      "value": "A2"
+    },
+    {
+      "address": "0003",
+      "value": "F8"
+    },
+    {
+      "address": "0004",
+      "value": "00"
+    },
+    {
+      "address": "0005",
+      "value": "B2"
+    },
+    {
+      "address": "0006",
+      "value": "E2"
+    },
+    {
+      "address": "0007",
+      "value": "7B"
+    },
+    {
+      "address": "0008",
+      "value": "64"
+    },
+    {
+      "address": "0009",
+      "value": "6C"
+    },
+    {
+      "address": "000A",
+      "value": "FC"
+    },
+    {
+      "address": "000B",
+      "value": "06"
+    },
+    {
+      "address": "000C",
+      "value": "52"
+    },
+    {
+      "address": "000D",
+      "value": "7A"
+    },
+    {
+      "address": "000E",
+      "value": "00"
+    },
+    {
+      "address": "0010",
+      "value": "A5"
+    }
+  ],
+  "port4_outputs": [
+    "A5"
+  ],
+  "q_edges": [
+    0,
+    1,
+    0
+  ],
+  "step_trace": [
+    {
+      "step": 1,
+      "pc": "0000",
+      "opcode": "F8",
+      "mnemonic": "LDI",
+      "cycles": 2,
+      "D": "10",
+      "DF": 0,
+      "Q": 0,
+      "P": 0,
+      "X": 0,
+      "R0": "0002",
+      "R1": "0000",
+      "R2": "0000",
+      "R3": "0000"
+    },
+    {
+      "step": 2,
+      "pc": "0002",
+      "opcode": "A2",
+      "mnemonic": "PLO",
+      "cycles": 2,
+      "D": "10",
+      "DF": 0,
+      "Q": 0,
+      "P": 0,
+      "X": 0,
+      "R0": "0003",
+      "R1": "0000",
+      "R2": "0010",
+      "R3": "0000"
+    },
+    {
+      "step": 3,
+      "pc": "0003",
+      "opcode": "F8",
+      "mnemonic": "LDI",
+      "cycles": 2,
+      "D": "00",
+      "DF": 0,
+      "Q": 0,
+      "P": 0,
+      "X": 0,
+      "R0": "0005",
+      "R1": "0000",
+      "R2": "0010",
+      "R3": "0000"
+    },
+    {
+      "step": 4,
+      "pc": "0005",
+      "opcode": "B2",
+      "mnemonic": "PHI",
+      "cycles": 2,
+      "D": "00",
+      "DF": 0,
+      "Q": 0,
+      "P": 0,
+      "X": 0,
+      "R0": "0006",
+      "R1": "0000",
+      "R2": "0010",
+      "R3": "0000"
+    },
+    {
+      "step": 5,
+      "pc": "0006",
+      "opcode": "E2",
+      "mnemonic": "SEX",
+      "cycles": 2,
+      "D": "00",
+      "DF": 0,
+      "Q": 0,
+      "P": 0,
+      "X": 2,
+      "R0": "0007",
+      "R1": "0000",
+      "R2": "0010",
+      "R3": "0000"
+    },
+    {
+      "step": 6,
+      "pc": "0007",
+      "opcode": "7B",
+      "mnemonic": "SEQ",
+      "cycles": 2,
+      "D": "00",
+      "DF": 0,
+      "Q": 1,
+      "P": 0,
+      "X": 2,
+      "R0": "0008",
+      "R1": "0000",
+      "R2": "0010",
+      "R3": "0000"
+    },
+    {
+      "step": 7,
+      "pc": "0008",
+      "opcode": "64",
+      "mnemonic": "OUT4",
+      "cycles": 2,
+      "D": "00",
+      "DF": 0,
+      "Q": 1,
+      "P": 0,
+      "X": 2,
+      "R0": "0009",
+      "R1": "0000",
+      "R2": "0011",
+      "R3": "0000"
+    },
+    {
+      "step": 8,
+      "pc": "0009",
+      "opcode": "6C",
+      "mnemonic": "INP4",
+      "cycles": 2,
+      "D": "5A",
+      "DF": 0,
+      "Q": 1,
+      "P": 0,
+      "X": 2,
+      "R0": "000A",
+      "R1": "0000",
+      "R2": "0011",
+      "R3": "0000"
+    },
+    {
+      "step": 9,
+      "pc": "000A",
+      "opcode": "FC",
+      "mnemonic": "ADI",
+      "cycles": 2,
+      "D": "60",
+      "DF": 0,
+      "Q": 1,
+      "P": 0,
+      "X": 2,
+      "R0": "000C",
+      "R1": "0000",
+      "R2": "0011",
+      "R3": "0000"
+    },
+    {
+      "step": 10,
+      "pc": "000C",
+      "opcode": "52",
+      "mnemonic": "STR",
+      "cycles": 2,
+      "D": "60",
+      "DF": 0,
+      "Q": 1,
+      "P": 0,
+      "X": 2,
+      "R0": "000D",
+      "R1": "0000",
+      "R2": "0011",
+      "R3": "0000"
+    },
+    {
+      "step": 11,
+      "pc": "000D",
+      "opcode": "7A",
+      "mnemonic": "REQ",
+      "cycles": 2,
+      "D": "60",
+      "DF": 0,
+      "Q": 0,
+      "P": 0,
+      "X": 2,
+      "R0": "000E",
+      "R1": "0000",
+      "R2": "0011",
+      "R3": "0000"
+    },
+    {
+      "step": 12,
+      "pc": "000E",
+      "opcode": "00",
+      "mnemonic": "IDL",
+      "cycles": 2,
+      "D": "60",
+      "DF": 0,
+      "Q": 0,
+      "P": 0,
+      "X": 2,
+      "R0": "000F",
+      "R1": "0000",
+      "R2": "0011",
+      "R3": "0000"
+    }
+  ],
+  "bus_events": [
+    {
+      "seq": 1,
+      "kind": "opcode",
+      "address": "0000",
+      "value": "F8"
+    },
+    {
+      "seq": 2,
+      "kind": "operand",
+      "address": "0001",
+      "value": "10"
+    },
+    {
+      "seq": 3,
+      "kind": "opcode",
+      "address": "0002",
+      "value": "A2"
+    },
+    {
+      "seq": 4,
+      "kind": "opcode",
+      "address": "0003",
+      "value": "F8"
+    },
+    {
+      "seq": 5,
+      "kind": "operand",
+      "address": "0004",
+      "value": "00"
+    },
+    {
+      "seq": 6,
+      "kind": "opcode",
+      "address": "0005",
+      "value": "B2"
+    },
+    {
+      "seq": 7,
+      "kind": "opcode",
+      "address": "0006",
+      "value": "E2"
+    },
+    {
+      "seq": 8,
+      "kind": "opcode",
+      "address": "0007",
+      "value": "7B"
+    },
+    {
+      "seq": 9,
+      "kind": "opcode",
+      "address": "0008",
+      "value": "64"
+    },
+    {
+      "seq": 10,
+      "kind": "io-data",
+      "address": "0010",
+      "value": "A5"
+    },
+    {
+      "seq": 11,
+      "kind": "io-out",
+      "address": "0004",
+      "value": "A5"
+    },
+    {
+      "seq": 12,
+      "kind": "opcode",
+      "address": "0009",
+      "value": "6C"
+    },
+    {
+      "seq": 13,
+      "kind": "io-in",
+      "address": "0004",
+      "value": "5A"
+    },
+    {
+      "seq": 14,
+      "kind": "io-store",
+      "address": "0011",
+      "value": "5A"
+    },
+    {
+      "seq": 15,
+      "kind": "opcode",
+      "address": "000A",
+      "value": "FC"
+    },
+    {
+      "seq": 16,
+      "kind": "operand",
+      "address": "000B",
+      "value": "06"
+    },
+    {
+      "seq": 17,
+      "kind": "opcode",
+      "address": "000C",
+      "value": "52"
+    },
+    {
+      "seq": 18,
+      "kind": "data-write",
+      "address": "0011",
+      "value": "60"
+    },
+    {
+      "seq": 19,
+      "kind": "opcode",
+      "address": "000D",
+      "value": "7A"
+    },
+    {
+      "seq": 20,
+      "kind": "opcode",
+      "address": "000E",
+      "value": "00"
+    }
+  ],
+  "final_state": {
+    "D": "60",
+    "DF": 0,
+    "Q": 0,
+    "P": 0,
+    "X": 2,
+    "PC": "000F",
+    "R0": "000F",
+    "R2": "0011",
+    "cycles": 24,
+    "instructions": 12,
+    "idle": true,
+    "halted": false,
+    "mem_0010_0013": [
+      "A5",
+      "60",
+      "00",
+      "00"
+    ]
+  }
+}

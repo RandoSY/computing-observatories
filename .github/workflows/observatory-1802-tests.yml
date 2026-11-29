@@ -1,0 +1,21 @@
+name: Observatory 1802 Tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  cosmac-1802:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Run CDP1802 and Galileo MAG unit tests
+        run: node processors/1802/tests/run_tests.js
+
+      - name: Verify golden traces and checksums
+        run: node processors/1802/tests/golden_traces.js --verify

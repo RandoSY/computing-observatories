@@ -16,7 +16,9 @@ AVR, MSP430, CH32V003, RP2040-related and other small-machine Forth work used to
 
 ### Processor simulators
 
-65C02, RCA COSMAC 1802, and related simulators/teaching systems belong here when their central purpose is to make architecture and execution observable.
+65C02, [RCA COSMAC 1802 / Galileo MAG](processors/1802/), and related simulators/teaching systems belong here when their central purpose is to make architecture and execution observable.
+
+The [`processors/1802/`](processors/1802/) package also serves as the repository's [reference test and golden-trace template](processors/1802/validation/golden-trace/README.md) for porting and verifying other microcontroller observatories.
 
 ### Visible state tools
 
@@ -38,7 +40,7 @@ Animated stack traces, glossaries, Reality View concepts, instruction stepping, 
 - `crcl/`
 - `forth-observatories/`
 - `processors/65c02/`
-- `processors/1802/`
+- [`processors/1802/`](processors/1802/) — RCA CDP1802 / Galileo MAG observatory, unit tests, and golden-trace template
 - `visible-state/`
 - `examples/`
 - `docs/`
@@ -51,3 +53,7 @@ Animated stack traces, glossaries, Reality View concepts, instruction stepping, 
 **Priority:** P2/P3 packaging. The goal is to preserve and package the strongest working examples without reopening broad feature development.
 
 Existing source and historical repositories still need to be classified as canonical source, upstream dependency, preserved snapshot, or superseded lineage.
+
+## Licensing
+
+See [`LICENSING.md`](LICENSING.md) (MIT for code; CC BY 4.0 for text and media, with documented exclusions for upstream firmware and unbundled third-party ROM/RAM archives).
