@@ -4,6 +4,10 @@ Computing Observatories are educational systems that make otherwise hidden compu
 
 The goal is not retrocomputing for nostalgia alone. Older and simpler machines are useful because a learner can still see enough of the whole system to form a working mental model.
 
+## Explore Project Atlas
+
+[Historical computing and computing observatory exhibits](https://randosy.github.io/project-atlas/atlas/exhibits/) — related public exhibits, educational resources and research context. Visit the [Project Atlas homepage](https://randosy.github.io/project-atlas/atlas/) to explore the full open archive.
+
 ## Canonical families
 
 ### CRCL
